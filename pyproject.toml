@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parseval"
+version = "0.1.0"
+description = "Native Persian LLM benchmark dataset and evaluation harness (OpenAI-compatible & Ollama)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Kalameh"}]
+requires-python = ">=3.9"
+
+[project.scripts]
+parseval = "parseval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
